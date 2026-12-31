@@ -1,0 +1,44 @@
+# Artefatos Android: nunca versionar neste repositório de documentação
+*.apk
+*.aab
+*.apks
+*.xapk
+*.apkm
+
+# Saídas de ferramentas de análise: material local de trabalho
+saida-jadx/
+saida-apktool/
+jadx-out/
+apktool-out/
+decompiled/
+raw/
+*.dex
+*.smali
+
+# Assinatura e credenciais
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+local.properties
+keystore.properties
+
+# Segredos e ambiente
+.env
+.env.*
+!.env.example
+google-services.json
+GoogleService-Info.plist
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Temporários
+*.log
+*.tmp
+*.bak
