@@ -61,6 +61,7 @@ Ferramentas típicas:
 - **JADX** — leitura de classes Java/Kotlin descompiladas de artefato autorizado.
 - **apktool** — manifesto e recursos decodificados para inspeção local.
 - **Ghidra** — somente quando houver bibliotecas nativas `.so` relevantes e autorização para esse nível de análise.
+- **REA** — camada que conecta o agente a essas ferramentas e devolve evidências verificáveis; instalação no Windows em `REA-SETUP.md`, nesta mesma pasta.
 
 Exemplos de uso local:
 

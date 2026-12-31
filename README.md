@@ -40,6 +40,7 @@ eng-reverse-mobile/
 ├── .gitignore
 ├── docs/
 │   ├── PROCESSO.md
+│   ├── REA-SETUP.md
 │   └── PROMPT-ANALISE-APK.md
 └── apks/
     ├── README.md
@@ -48,6 +49,7 @@ eng-reverse-mobile/
 ```
 
 - `docs/PROCESSO.md` — metodologia REA passo a passo.
+- `docs/REA-SETUP.md` — instalação da ferramenta REA no Windows 11, motor JADX e primeiros comandos, incluindo XAPK.
 - `docs/PROMPT-ANALISE-APK.md` — prompt reutilizável para pedir a análise a um modelo de IA junto do APK.
 - `TEMPLATE.md` — modelo completo da documentação de cada aplicativo.
 - `apks/` — uma pasta por aplicativo analisado, cada uma com seu `README.md`.
